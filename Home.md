@@ -11,11 +11,11 @@ _Secondly we need to launch SLAM:_ <br>
 `$ export TURTLEBOT3_MODEL = waffle_pi`<br>
 `$ roslaunch tutrlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping`
 
-_Then, remotely control turtlebot3: _ <br>
+_Then, remotely control turtlebot3: _<br>
 
 `$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
 
-_After that, we should type the following code for saving the map: _ <br>
+_After that, we should type the following code for saving the map:_<br>
 
 `$ rosrun map_server map_saver -f ~/map`
 
