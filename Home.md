@@ -31,3 +31,4 @@ You need to open a new terminal window and write the following piece of code: <b
 
 
 ***
+That's all... you're ready to go with it now, enjoy :)
